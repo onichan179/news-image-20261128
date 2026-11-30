@@ -1,5 +1,9 @@
 # The World in One Image — Saturday 28 November 2026
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/onichan179/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/onichan179/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 Entry for the make.fun bounty
 [“Sum up 28 November's world news in one image”](https://make.fun/bounty/news-image-20261128)
 ($100 prize pool; ends Mon 30 Nov 2026, 07:00 WIB / 00:00 UTC).
@@ -51,3 +55,7 @@ python3 main.py        # writes /output/entry.png
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5kjt1fsb&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
